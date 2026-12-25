@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+
+# Sidecar binaries (downloaded via scripts/setup-sidecars.ps1)
+src-tauri/binaries/*.exe
+src-tauri/binaries/SHA256SUMS.txt
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
